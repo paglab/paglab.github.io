@@ -1,5 +1,5 @@
 ---
-title: 'PRECISION Workshop: Hyperspectral Remote Sensing & AI in Agriculture'
+title: 'PRECISION 2nd Workshop: Hyperspectral Remote Sensing & AI in Agriculture'
 subtitle: 'International workshop of the PRECISION project, organised by the TUM Precision Agriculture Lab and the University of Luxembourg'
 
 event: International Workshop of the PRECISION Project
