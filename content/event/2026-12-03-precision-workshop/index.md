@@ -68,7 +68,7 @@ The **TUM Precision Agriculture Lab** and the **University of Luxembourg** invit
 | **13:00 – 13:45** | *Bridging physics and ML for vegetation nitrogen retrieval: From hyperspectral protein-sensitive retrievals to operational crop nitrogen monitoring* | Dr. **Jochem Verrelst**, University of Valencia, Spain |
 | **13:45 – 14:30** | *LESS: 3D Radiative Transfer Modeling of Heterogeneous Vegetation Canopies and Its Remote Sensing Applications* <br>💻 Online talk (13:45 CET = 20:45 Beijing time) | Prof. **Jianbo Qi**, Beijing Normal University, China |
 | **14:30 – 15:00** | ☕ **Coffee break** | |
-| **15:00 – 15:45** | *The SCOPE model and its applications to plant stress and evapotranspiration* (working topic) | Prof. **Egor Prikaziuk**, University of Twente (ITC), Netherlands |
+| **15:00 – 15:45** | *The SCOPE model and its applications to plant stress and evapotranspiration* | Prof. **Egor Prikaziuk**, University of Twente (ITC), Netherlands |
 | **15:45 – 16:30** | *From Remote Sensing of Crop Nitrogen Status to Fertilizer Recommendations: A Physics-Informed AI Framework for Winter Wheat* | Prof. Dr. [**Kang Yu**](/author/prof.-dr.-kang-yu/), Technical University of Munich |
 | **16:30 – 17:00** | 💬 **Group discussion:** *Hyperspectral remote sensing, RTM and AI in agriculture: open questions and collaboration opportunities* | All participants |
 | **17:00** | 🍽️ **Conference dinner** (venue to be announced) | |
