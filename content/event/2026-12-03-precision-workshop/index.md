@@ -68,7 +68,7 @@ The **TUM Precision Agriculture Lab** and the **University of Luxembourg** invit
 | **13:00 – 13:45** | *Bridging physics and ML for vegetation nitrogen retrieval: From hyperspectral protein-sensitive retrievals to operational crop nitrogen monitoring* | Dr. **Jochem Verrelst**, University of Valencia, Spain |
 | **13:45 – 14:30** | *LESS: 3D Radiative Transfer Modeling of Heterogeneous Vegetation Canopies and Its Remote Sensing Applications* <br>💻 Online talk (13:45 CET = 20:45 Beijing time) | Prof. **Jianbo Qi**, Beijing Normal University, China |
 | **14:30 – 15:00** | ☕ **Coffee break** | |
-| **15:00 – 15:45** | *The SCOPE model and its applications to plant stress and evapotranspiration* | Prof. **Egor Prikaziuk**, University of Twente (ITC), Netherlands |
+| **15:00 – 15:45** | *The SCOPE model and its applications to plant stress and evapotranspiration* | Dr. **Egor Prikaziuk**, University of Twente (ITC), Netherlands |
 | **15:45 – 16:30** | *From Remote Sensing of Crop Nitrogen Status to Fertilizer Recommendations: A Physics-Informed AI Framework for Winter Wheat* | Prof. Dr. [**Kang Yu**](/author/prof.-dr.-kang-yu/), Technical University of Munich |
 | **16:30 – 17:00** | 💬 **Group discussion:** *Hyperspectral remote sensing, RTM and AI in agriculture: open questions and collaboration opportunities* | All participants |
 | **17:00** | 🍽️ **Conference dinner** (venue to be announced) | |
@@ -88,7 +88,7 @@ Morning: talks by the PRECISION project team on the Weihenstephan Campus. Aftern
 | **11:00 – 11:30** | *Hyperspectral Image Classification Using a Deep Learning Framework* | **Salena Akter**, University of Luxembourg |
 | **11:30 – 12:00** | *Looking back to the field season 2025/2026* | Dr. **Thorsten Ruf**, Institut fir Biologesch Landwirtschaft an Agrarökologie (IBLA), Luxembourg |
 | **12:00 – 13:30** | 🍽️ **Lunch and transfer to Dürnast** (times to be confirmed) | |
-| **14:00 – 17:00** | 🛠️ **Hands-on session: the SCOPE model** (mainly for students) <br>Seminarraum 80, GHL Dürnast (room 4234.EG.526) · start time to be confirmed | Prof. **Egor Prikaziuk**, University of Twente (ITC) |
+| **14:00 – 17:00** | 🛠️ **Hands-on session: the SCOPE model** (mainly for students) <br>Seminarraum 80, GHL Dürnast (room 4234.EG.526) · start time to be confirmed | Dr. **Egor Prikaziuk**, University of Twente (ITC) |
 
 ---
 
