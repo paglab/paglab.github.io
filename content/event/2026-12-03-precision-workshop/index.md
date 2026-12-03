@@ -57,7 +57,7 @@ The **TUM Precision Agriculture Lab** and the **University of Luxembourg** invit
 - **Day 1 (Thursday afternoon):** talks on hyperspectral nitrogen retrieval, 3D radiative transfer modelling, the SCOPE model and physics-informed AI for nitrogen fertilizer recommendations, followed by a group discussion and the conference dinner.
 - **Day 2 (Friday):** talks by the PRECISION project team (TUM, University of Luxembourg, IBLA) in the morning, and a hands-on SCOPE session at the TUM research station Dürnast in the afternoon.
 
-💻 **Remote participation is possible** — an online meeting link will be provided for remote participants and for the online talk.
+💻 **Remote participation is possible** via Microsoft Teams: [**join the online meeting**](https://teams.microsoft.com/meet/3267159477833148?p=F3OdrhLuH7iQtEnBEw).
 
 ---
 
@@ -96,7 +96,7 @@ Morning: talks by the PRECISION project team on the Weihenstephan Campus. Aftern
 
 - **Thursday and Friday morning:** Seminar Room 29 (room 4226.01.029, 1st floor), iGZW building, Gregor-Mendel-Str. 4, TUM Weihenstephan Campus, 85354 Freising ([room finder](https://nav.tum.de/en/room/4226.01.029)). Because of building works, this booking may still change; the fallback is the seminar room at the TUM research station Dürnast.
 - **Friday afternoon:** Seminarraum 80 (room 4234.EG.526, ground floor), Gewächshauslaborzentrum (GHL), TUM research station Dürnast, Dürnast 9, 85354 Freising ([room finder](https://nav.tum.de/room/4234.EG.526)), outside the main campus. Transport details will follow.
-- **Online participation:** an online meeting link will be provided for remote participants and for the online talk.
+- **Online participation:** via Microsoft Teams, [join the online meeting](https://teams.microsoft.com/meet/3267159477833148?p=F3OdrhLuH7iQtEnBEw).
 - **Recommended hotel:** [Gasthof Lerner](https://gasthof-lerner.de), Freising — close to the campus.
 
 ---
