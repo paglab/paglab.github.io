@@ -75,7 +75,7 @@ In the afternoon, the workshop moved to the TUM research station Dürnast, where
 
 ## Thanks
 
-With this, the PRECISION 2nd Workshop came to an end: two days of talks, deep discussions and hands-on work that brought guest researchers, the project team and students together. Read about [Day 1](/post/2026-12-03-precision-2nd-workshop-day-1/), with talks by Jochem Verrelst, Jianbo Qi, Egor Prikaziuk and Kang Yu, and see the full programme on the [event page](/event/2026-12-03-precision-workshop/).
+With this, the PRECISION 2nd Workshop came to an end: two days of talks, deep discussions and hands-on work that brought guest researchers, the project team and students together. Read about [Day 1](/post/2026-12-03-precision-2nd-workshop-day-1/), with talks by Jochem Verrelst, Jianbo Qi, Egor Prikaziuk and Kang Yu, and see the full programme on the [event page](/event/2026-12-03-precision-workshop/). This 2nd workshop built on the first PRECISION workshop, [*Hyperspectral Remote Sensing and AI in Agriculture*](/post/2026-02-06-uni-lu-workshop-hyperspectral-ai-in-ag/), held at the University of Luxembourg in February 2026.
 
 Many thanks to Thorsten, Anirudh, Wuhua, Addisu and Salena for their talks, and to Egor for staying on for a second day to lead the hands-on session. Thanks also to our partners at the University of Luxembourg and IBLA, to [Dr. Anirudh Belwalkar](/author/dr.-anirudh-belwalkar/) and [Wuhua Wang](/author/wuhua-wang/) for coordinating the workshop at the TUM research station Dürnast, and to everyone in the room and online. The workshop is part of the [PRECISION project](/project/precision/), funded by the Luxembourg National Research Fund (FNR) and the Ministry of Agriculture, Viticulture and Rural Development (MAVDR).
 

@@ -83,7 +83,7 @@ The final discussion continued well after dark outside, with colleagues still co
 
 ## What's Next
 
-The second day (4 December) is dedicated to the PRECISION project itself. The project team from TUM, the University of Luxembourg and IBLA presents its latest work, and Dr. Egor Prikaziuk leads a hands-on SCOPE session for students at the TUM research station Dürnast. The full programme is on the [event page](/event/2026-12-03-precision-workshop/). This 2nd workshop builds on the first PRECISION workshop, [*Hyperspectral Remote Sensing and AI in Agriculture*](/post/2026-02-06-uni-lu-workshop-hyperspectral-ai-in-ag/), held at the University of Luxembourg in February 2026.
+The second day (4 December) is dedicated to the PRECISION project itself. The project team from TUM, the University of Luxembourg and IBLA presents its latest work, and Dr. Egor Prikaziuk leads a hands-on SCOPE session for students at the TUM research station Dürnast. Read about the second day in our [Day 2 post](/post/2026-12-04-precision-2nd-workshop-day-2/). The full programme is on the [event page](/event/2026-12-03-precision-workshop/). This 2nd workshop builds on the first PRECISION workshop, [*Hyperspectral Remote Sensing and AI in Agriculture*](/post/2026-02-06-uni-lu-workshop-hyperspectral-ai-in-ag/), held at the University of Luxembourg in February 2026.
 
 ## Thanks
 
