@@ -10,7 +10,7 @@ tags:
 - UAV
 - Deep Learning
 - Crop Nitrogen Management
-- Radiative Transfer
+- Radiative transfer model (RTM)
 - PROSAIL
 - SWIR
 - Remote Sensing

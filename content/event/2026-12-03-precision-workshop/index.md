@@ -25,7 +25,7 @@ all_day: false
 publishDate: '2026-12-01T00:00:00Z'
 
 authors: [Kang Yu, Anirudh Belwalkar]
-tags: [Hyperspectral, Remote sensing, Radiative transfer, AI, Precision Agriculture, Crop Nitrogen Management, Wheat]
+tags: [Hyperspectral, Remote sensing, Radiative transfer model (RTM), AI, Precision Agriculture, Crop Nitrogen Management, Wheat]
 categories: [conference]
 
 # Is this a featured talk? (true/false)

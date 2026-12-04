@@ -87,6 +87,6 @@ The second day (4 December) is dedicated to the PRECISION project itself. The pr
 
 ## Thanks
 
-Many thanks to Jochem, Jianbo and Egor for their inspiring talks and for giving so generously of their time, Jianbo late into his evening in Beijing. Thanks also to our partners at the University of Luxembourg, to [Dr. Anirudh Belwalkar](/author/dr.-anirudh-belwalkar/) for coordinating the programme, to [Jingcheng Zhang](/author/jingcheng-zhang/), [Shuai Yang](/author/shuai-yang/) and colleagues for the photos, and to everyone in the room and online who made it such an engaging afternoon. The workshop is part of the [PRECISION project](/project/precision/), funded by the Luxembourg National Research Fund (FNR) and the Ministry of Agriculture, Viticulture and Rural Development (MAVDR).
+Many thanks to Jochem, Jianbo and Egor for their inspiring talks and for giving so generously of their time, Jianbo late into his evening in Beijing. Thanks also to our partners at the University of Luxembourg, to [Dr. Anirudh Belwalkar](/author/dr.-anirudh-belwalkar/) and [Wuhua Wang](/author/wuhua-wang/) for coordinating the workshop, to [Jingcheng Zhang](/author/jingcheng-zhang/), [Shuai Yang](/author/shuai-yang/) and colleagues for the photos, and to everyone in the room and online who made it such an engaging afternoon. The workshop is part of the [PRECISION project](/project/precision/), funded by the Luxembourg National Research Fund (FNR) and the Ministry of Agriculture, Viticulture and Rural Development (MAVDR).
 
 *— TUM Precision Agriculture Lab*

@@ -11,7 +11,7 @@ tags:
   - Chlorophyll
   - Multi-temporal earth observation
   - machine learning
-  - Radiative transfer models
+  - Radiative transfer model (RTM)
 subtitle: ''
 summary: 'Our lab has developed the world’s first global dataset of canopy chlorophyll content (CCC) using Sentinel-3 satellite observations, providing a powerful tool for monitoring vegetation health, crop conditions, and ecosystem responses to climate change.'
 authors: [Dong Li, Drone Pag]

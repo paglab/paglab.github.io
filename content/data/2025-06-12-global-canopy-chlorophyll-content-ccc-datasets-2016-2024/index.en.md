@@ -8,7 +8,7 @@ categories:
 summary: "Public dataset of global effective canopy chlorophyll content (CCC) derived from Sentinel-3 OLCI TOA reflectance, available as 8-day and 10-day composites."
 
 authors: [Dong Li, Kang Yu]
-tags: ["Sentinel-3", "Canopy Chlorophyll", "Remote Sensing", "TOA", "Radiative transfer models"]
+tags: ["Sentinel-3", "Canopy Chlorophyll", "Remote Sensing", "TOA", "Radiative transfer model (RTM)"]
 categories: [data]
 
 #doi: "10.1016/j.rse.2025.114845"
